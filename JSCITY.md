@@ -1,6 +1,3 @@
-JSCity
-========
-
 Welcome to the JSCity wiki!
 The JSCity is a tool, written in JavaScript that was built to provide a concrete vision of software organization, enabling the mapping of significant information source. Below you can see some examples of cities that have been generated in jscity 
 
