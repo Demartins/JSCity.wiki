@@ -2,46 +2,59 @@ Welcome to the JSCity wiki!
 The JSCity is a tool, written in JavaScript that was built to provide a concrete vision of software organization, enabling the mapping of significant information source. Below you can see some examples of cities that have been generated in jscity 
 
 
-### Gallery###
-|     		|   										|
-|:-----:		|:---:										|
-|     	ace	|   		[	![ace](	https://github.com/malilovick/jscity/blob/master/img/thumb/ace.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	algorithmsjs	|   		[	![algorithmsjs](	https://github.com/malilovick/jscity/blob/master/img/thumb/algorithmsjs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	angular	|   		[	![angular](	https://github.com/malilovick/jscity/blob/master/img/thumb/angular.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	backbone	|   		[	![backbone](	https://github.com/malilovick/jscity/blob/master/img/thumb/backbone.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	bootstrap	|   		[	![bootstrap](	https://github.com/malilovick/jscity/blob/master/img/thumb/bootstrap.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	bower	|   		[	![bower](	https://github.com/malilovick/jscity/blob/master/img/thumb/bower.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	chartjs	|   		[	![chartjs](	https://github.com/malilovick/jscity/blob/master/img/thumb/chartjs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	clumsybird	|   		[	![clumsybird](	https://github.com/malilovick/jscity/blob/master/img/thumb/clumsybird.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	d3js	|   		[	![d3js](	https://github.com/malilovick/jscity/blob/master/img/thumb/d3js.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	deckjs	|   		[	![deckjs](	https://github.com/malilovick/jscity/blob/master/img/thumb/deckjs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	express	|   		[	![express](	https://github.com/malilovick/jscity/blob/master/img/thumb/express.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	florajs	|   		[	![florajs](	https://github.com/malilovick/jscity/blob/master/img/thumb/florajs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	ghost	|   		[	![ghost](	https://github.com/malilovick/jscity/blob/master/img/thumb/ghost.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	grunt	|   		[	![grunt](	https://github.com/malilovick/jscity/blob/master/img/thumb/grunt.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	gulp	|   		[	![gulp](	https://github.com/malilovick/jscity/blob/master/img/thumb/gulp.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	impressjs	|   		[	![impressjs](	https://github.com/malilovick/jscity/blob/master/img/thumb/impressjs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	ionic	|   		[	![ionic](	https://github.com/malilovick/jscity/blob/master/img/thumb/ionic.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	isomer	|   		[	![isomer](	https://github.com/malilovick/jscity/blob/master/img/thumb/isomer.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	jade	|   		[	![jade](	https://github.com/malilovick/jscity/blob/master/img/thumb/jade.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	jasmine	|   		[	![jasmine](	https://github.com/malilovick/jscity/blob/master/img/thumb/jasmine.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	jquery	|   		[	![jquery](	https://github.com/malilovick/jscity/blob/master/img/thumb/jquery.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	jqueryfileupload	|   		[	![jqueryfileupload](	https://github.com/malilovick/jscity/blob/master/img/thumb/jqueryfileupload.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	leaflet	|   		[	![leaflet](	https://github.com/malilovick/jscity/blob/master/img/thumb/leaflet.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	less	|   		[	![less](	https://github.com/malilovick/jscity/blob/master/img/thumb/less.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	meteor	|   		[	![meteor](	https://github.com/malilovick/jscity/blob/master/img/thumb/meteor.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	modernizr	|   		[	![modernizr](	https://github.com/malilovick/jscity/blob/master/img/thumb/modernizr.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	mootools	|   		[	![mootools](	https://github.com/malilovick/jscity/blob/master/img/thumb/mootools.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	mustache	|   		[	![mustache](	https://github.com/malilovick/jscity/blob/master/img/thumb/mustache.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	paperjs	|   		[	![paperjs](	https://github.com/malilovick/jscity/blob/master/img/thumb/paperjs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	parallax	|   		[	![parallax](	https://github.com/malilovick/jscity/blob/master/img/thumb/parallax.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	pdfjs	|   		[	![pdfjs](	https://github.com/malilovick/jscity/blob/master/img/thumb/pdfjs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	pixi	|   		[	![pixi](	https://github.com/malilovick/jscity/blob/master/img/thumb/pixi.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	react	|   		[	![react](	https://github.com/malilovick/jscity/blob/master/img/thumb/react.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	respond	|   		[	![respond](	https://github.com/malilovick/jscity/blob/master/img/thumb/respond.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	reveal	|   		[	![reveal](	https://github.com/malilovick/jscity/blob/master/img/thumb/reveal.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	select2	|   		[	![select2](	https://github.com/malilovick/jscity/blob/master/img/thumb/select2.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	semanticui	|   		[	![semanticui](	https://github.com/malilovick/jscity/blob/master/img/thumb/semanticui.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	slick	|   		[	![slick](	https://github.com/malilovick/jscity/blob/master/img/thumb/slick.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	soket.io	|   		[	![soket.io](	https://github.com/malilovick/jscity/blob/master/img/thumb/soket.io.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
-|     	threejs	|   		[	![threejs](	https://github.com/malilovick/jscity/blob/master/img/thumb/threejs.png	)	]	(	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/	)	|
+### 3D Cities###
+
+
+<table>
+<tr valign="top">
+<td width="25%" align="center">ace	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/ace.png></a></td>
+<td width="25%" align="center">algorithmsjs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/algorithmsjs.png></a></td>
+<td width="25%" align="center">angular	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/angular.png></a></td>
+<td width="25%" align="center">backbone	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/backbone.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">bootstrap	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/bootstrap.png></a></td>
+<td width="25%" align="center">bower	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/bower.png></a></td>
+<td width="25%" align="center">chartjs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/chartjs.png></a></td>
+<td width="25%" align="center">clumsybird	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/clumsybird.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">d3js	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/d3js.png></a></td>
+<td width="25%" align="center">deckjs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/deckjs.png></a></td>
+<td width="25%" align="center">express	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/express.png></a></td>
+<td width="25%" align="center">florajs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/florajs.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">ghost	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/ghost.png></a></td>
+<td width="25%" align="center">grunt	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/grunt.png></a></td>
+<td width="25%" align="center">gulp	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/gulp.png></a></td>
+<td width="25%" align="center">impressjs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/impressjs.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">ionic	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/ionic.png></a></td>
+<td width="25%" align="center">isomer	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/isomer.png></a></td>
+<td width="25%" align="center">jade	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/jade.png></a></td>
+<td width="25%" align="center">jasmine	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/jasmine.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">jquery	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/jquery.png></a></td>
+<td width="25%" align="center">jqueryfileupload	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/jqueryfileupload.png></a></td>
+<td width="25%" align="center">leaflet	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/leaflet.png></a></td>
+<td width="25%" align="center">less	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/less.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">meteor	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/meteor.png></a></td>
+<td width="25%" align="center">modernizr	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/modernizr.png></a></td>
+<td width="25%" align="center">mootools	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/mootools.png></a></td>
+<td width="25%" align="center">mustache	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/mustache.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">paperjs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/paperjs.png></a></td>
+<td width="25%" align="center">parallax	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/parallax.png></a></td>
+<td width="25%" align="center">pdfjs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/pdfjs.png></a></td>
+<td width="25%" align="center">pixi	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/pixi.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">react	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/react.png></a></td>
+<td width="25%" align="center">respond	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/respond.png></a></td>
+<td width="25%" align="center">reveal	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/reveal.png></a></td>
+<td width="25%" align="center">select2	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/select2.png></a></td>
+</tr><tr valign="top">
+<td width="25%" align="center">semanticui	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/semanticui.png></a></td>
+<td width="25%" align="center">slick	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/slick.png></a></td>
+<td width="25%" align="center">soket.io	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250" src=https://github.com/malilovick/jscity/blob/master/img/thumb/soket.io.png></a></td>
+<td width="25%" align="center">threejs	<br>	<a href=	http://ec2-54-94-194-78.sa-east-1.compute.amazonaws.com:800/><img width="250"src=https://github.com/malilovick/jscity/blob/master/img/thumb/threejs.png></a></td>
+</tr>
+</table> 
