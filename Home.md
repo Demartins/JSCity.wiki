@@ -1,11 +1,6 @@
 Welcome to the JSCity wiki!
 The JSCity is a tool, written in JavaScript that was built to provide a concrete vision of software organization, enabling the mapping of significant information source. Below you can see some examples of cities that have been generated in jscity 
-
-
 ### 3D Cities###
-
-
-
 <table>
 <tr valign="top">
 <td width="25%" align="center">ace<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=2 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/ace.png></a></td>	
@@ -18,7 +13,7 @@ The JSCity is a tool, written in JavaScript that was built to provide a concrete
 <td width="25%" align="center">chartjs<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=8 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/chartjs.png></a></td>	
 <td width="25%" align="center">clumsybird<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=9 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/clumsybird.png></a></td>	
 </tr><tr valign="top">
-<td width="25%" align="center">d3js<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=10 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/d3js.png></a></td>	
+<td width="25%" align="center">threejs<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=41 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/threejs.png></a></td>	
 <td width="25%" align="center">deckjs<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=11 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/deckjs.png></a></td>	
 <td width="25%" align="center">express<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=12 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/express.png></a></td>	
 <td width="25%" align="center">florajs<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=13 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/florajs.png></a></td>	
@@ -38,7 +33,7 @@ The JSCity is a tool, written in JavaScript that was built to provide a concrete
 <td width="25%" align="center">leaflet<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=24 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/leaflet.png></a></td>	
 <td width="25%" align="center">less<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=25 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/less.png></a></td>	
 </tr><tr valign="top">
-<td width="25%" align="center">meteor<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=26 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/meteor.png></a></td>	
+<td width="25%" align="center">soket.io<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=40 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/soket.io.png></a></td>	
 <td width="25%" align="center">modernizr<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=27 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/modernizr.png></a></td>	
 <td width="25%" align="center">mootools<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=28 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/mootools.png></a></td>	
 <td width="25%" align="center">mustache<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=29 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/mustache.png></a></td>	
@@ -55,11 +50,7 @@ The JSCity is a tool, written in JavaScript that was built to provide a concrete
 </tr><tr valign="top">
 <td width="25%" align="center">semanticui<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=38 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/semanticui.png></a></td>	
 <td width="25%" align="center">slick<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=39 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/slick.png></a></td>	
-<td width="25%" align="center">soket.io<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=40 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/soket.io.png></a></td>	
-<td width="25%" align="center">threejs<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=41 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/threejs.png></a></td>	
+<td width="25%" align="center"></td>	
+<td width="25%" align="center"></td>	
 </tr>
 </table>
-
-
-
-
