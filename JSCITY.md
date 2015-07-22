@@ -9,7 +9,7 @@ The Number Of Lines (LOC) represents the height of the buildings/functions; the 
 
 See and navigate by a list of cities for popular JavaScript software:
  
-### Small Cities (load in seconds; use the mouse scroll to zoom in/out)
+### Small Cities (load in seconds; use mouse scroll to zoom in/out)
 
 <table>
 <tr valign="top">
@@ -46,7 +46,7 @@ See and navigate by a list of cities for popular JavaScript software:
 </tr>
 </table>
 
-### Medium and Large Cities (may take minutes to load; use the mouse scroll to zoom in/out)
+### Medium and Large Cities (may take minutes to load; use mouse scroll to zoom in/out)
 
 <table>
 <tr valign="top">
