@@ -1,5 +1,3 @@
-Welcome to the JSCity wiki!
-
 JSCity is an implementation of [Code City](http://www.inf.usi.ch/phd/wettel/codecity.html) metaphor for visualizing source code. We adapted and implemented this metaphor for JavaScript, using the 
 [three.js](http://threejs.org/) 3D library.
 
