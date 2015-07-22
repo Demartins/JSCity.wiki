@@ -1,13 +1,13 @@
 JSCity is an implementation of the [Code City](http://www.inf.usi.ch/phd/wettel/codecity.html) metaphor for visualizing source code. We adapted and implemented this metaphor for JavaScript, using the 
 [three.js](http://threejs.org/) 3D library.
 
-In our adapted metaphor, a JavaScript program is represented as a _city_; folders are _districts_ and files are _sub-districts_; the _buildings_ are functions; inner functions are represented as buildings on the top of their nested function/building. 
+JSCity represents a JavaScript program as a _city_; folders are _districts_ and files are _sub-districts_; the _buildings_ are functions; inner functions are represented as buildings on the top of their nested function/building. 
 
-The Number Of Lines (LOC) represents the height of the buildings/functions; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings denote named functions; green buildings are anonymous functions.
+The Number Of Lines of Source (LOC) represents the height of the buildings/functions; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings denote named functions; green buildings are anonymous functions.
 
 ### Examples###
 
-See and navigate by a list of cities for popular JavaScript software:
+See and navigate by a list of cities for popular JavaScript software. 
  
 ### Small Cities (load in seconds; use mouse scroll to zoom in/out)
 
