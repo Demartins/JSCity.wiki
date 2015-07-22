@@ -9,6 +9,7 @@ See and navigate by a list of cities for popular JavaScript software:
  
 ### 3D Cities###
 
+(use the mouse scroll to zoom in and zoom out)
 ### Small Cities (load in seconds)
 
 <table>
