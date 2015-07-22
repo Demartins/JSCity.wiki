@@ -40,7 +40,14 @@ As illustrated in the following figure, a JavaScript program is represented as a
 </tr><tr valign="top">
 <td width="25%" align="center">jquery<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=23 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/jquery.png></a></td>	
 <td width="25%" align="center">jqueryfileupload<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=24 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/jqueryfileupload.png></a></td>	
-</tr><tr valign="top">
+</tr>
+</tr>
+</table>
+
+### Medium and Large Cities (may take minutes to load)
+
+<table>
+<tr valign="top">
 <td width="25%" align="center">leaflet<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=25 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/leaflet.png></a></td>	
 <td width="25%" align="center">less<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=26 target="_blank"><img width="250"  src=https://github.com/malilovick/jscity/blob/master/img/thumb/less.png></a></td>	
 </tr><tr valign="top">
