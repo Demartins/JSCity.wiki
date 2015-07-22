@@ -1,5 +1,10 @@
 Welcome to the JSCity wiki!
-The JSCity is a tool, written in JavaScript that was built to provide a concrete vision of software organization, enabling the mapping of significant information source. Below you can see some examples of cities that have been generated in jscity 
+
+JSCity is an implementation of [Code City](http://www.inf.usi.ch/phd/wettel/codecity.html)metaphor for visualizing source code. We adapted and implemented this metaphor for JavaScript, using the 
+[three.js](http://threejs.org/) 3D library.
+
+As illustrated in the following figure, a JavaScript program is represented as a city; folders are districts and files are sub-districts; the buildings are functions; inner functions are represented as building on the top of their nested function/building. See and navigate by a list of cities for popular JavaScript software:
+ 
 ### 3D Cities###
 <table>
 <tr valign="top">
