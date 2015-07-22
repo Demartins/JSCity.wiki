@@ -5,12 +5,10 @@ In our adapted metaphor, a JavaScript program is represented as a city; folders 
 
 The Number Of Lines (LOC) represents the height of the buildings/functions; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings denote named functions; green buildings are anonymous functions.
 
-### JS Cities Examples###
+### Examples###
 
 See and navigate by a list of cities for popular JavaScript software:
  
-
-
 ### Small Cities (load in seconds; use the mouse scroll to zoom in/out)
 
 <table>
