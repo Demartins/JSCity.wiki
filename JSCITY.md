@@ -85,12 +85,15 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">react<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=34 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/react.png></a></td>	
 		<td width="25%" align="center">select2<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=37 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/select2.png></a></td>	
 	</tr>
+
 	<tr valign="top">
 		<td width="25%" align="center">semanticui<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=38 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/semanticui.png></a></td>	
 		<td width="25%" align="center">ace<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=2 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/ace.png></a></td>	
 	</tr>
+
 	<tr valign="top">
 		<td width="25%" align="center">angular<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=4 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/angular.png></a></td>	
 		<td width="25%" align="center">modernizr<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=17 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/modernizr.png></a></td>	
 	</tr>
+
 </table>
