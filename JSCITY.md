@@ -95,5 +95,4 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">angular<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=4 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/angular.png></a></td>	
 		<td width="25%" align="center">modernizr<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=17 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/modernizr.png></a></td>	
 	</tr>
-
 </table>
